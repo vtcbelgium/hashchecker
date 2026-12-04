@@ -1,18 +1,23 @@
 # HashChecker
 
-[![Live Site](https://img.shields.io/badge/Live_Tool-hashchecker.othrys.be-0284c7?style=flat-square)](https://hashchecker.othrys.be)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25_Client--Side-16a34a?style=flat-square)](https://hashchecker.othrys.be)
-[![Cookies](https://img.shields.io/badge/Cookies-0-blue?style=flat-square)](https://hashchecker.othrys.be)
-[![WCAG AA](https://img.shields.io/badge/Accessibility-WCAG_AA-blueviolet?style=flat-square)](https://hashchecker.othrys.be)
+Client-side SHA-256 and SHA-512 checksum verifier using hardware-accelerated WebCrypto in the browser.
 
-> Fast, private, client-side hardware-accelerated WebCrypto SHA-256 and SHA-512 checksum verifier. Runs 100% in your browser with zero server uploads, zero cookies, and no third-party trackers (anonymous cookieless page counts only).
+**Live:** [https://hashchecker.othrys.be](https://hashchecker.othrys.be)
 
-## Features
-- **100% Client-Side:** Files and confidential data never leave your device.
-- **Zero Cookies & Zero Trackers:** Closed-valve privacy architecture: 0 third-party scripts; first-party anonymous page counts via stats.othrys.be.
-- **Keyboard Spotlight:** Jump to any of the 20 sovereign tools anytime by pressing <kbd>⌘K</kbd> or <kbd>Ctrl+K</kbd>.
-- **PWA Ready:** Works offline on laptops, MacBooks, tablets, and mobile devices.
+## How it works
 
-## Direct Web Access
-Use the live tool instantly without installing anything:
-[https://hashchecker.othrys.be](https://hashchecker.othrys.be)
+HashChecker runs 100% in your browser. Checksums are computed on your device with zero uploads, no account required, and zero tracking cookies.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Use the URL printed by the dev server. For a production build:
+
+```bash
+npm run build
+npm run preview
+```
